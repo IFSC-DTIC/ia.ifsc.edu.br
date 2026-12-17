@@ -3,10 +3,10 @@
  * Inicializacao e Orquestracao Modular
  */
 
-import { loadCatalog } from './data/catalog.js?v=20261030v1';
-import { UIController, initAntiSpamEmails, FocusTrap } from './modules/ui.js?v=20261030v1';
-import { AppRouter } from './modules/router.js?v=20261030v1';
-import { Analytics } from './modules/analytics.js?v=20261030v1';
+import { loadCatalog } from './data/catalog.js?v=20261216v1';
+import { UIController, initAntiSpamEmails, FocusTrap } from './modules/ui.js?v=20261216v1';
+import { AppRouter } from './modules/router.js?v=20261216v1';
+import { Analytics } from './modules/analytics.js?v=20261216v1';
 
 async function initApp() {
   try {

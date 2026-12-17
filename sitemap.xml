@@ -36,6 +36,14 @@
     <priority>0.8</priority>
   </url>
 
+  <!-- Auxílio a Pesquisadores (JBI & Bibliometria) -->
+  <url>
+    <loc>https://ia.ifsc.edu.br/pesquisa</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
   <!-- Deep Link Oficial: Questionário de Maturidade com SIGAA -->
   <url>
     <loc>https://ia.ifsc.edu.br/?app=form</loc>
@@ -45,6 +53,12 @@
   </url>
 
   <!-- Deep Links: Ferramentas Homologadas DTIC / CGD -->
+  <url>
+    <loc>https://ia.ifsc.edu.br/?app=curador-cientifico</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
   <url>
     <loc>https://ia.ifsc.edu.br/?app=guardiao</loc>
     <lastmod>2026-10-30</lastmod>
@@ -157,12 +171,6 @@
   </url>
   <url>
     <loc>https://ia.ifsc.edu.br/?app=g-antigravity-cli</loc>
-    <lastmod>2026-10-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://ia.ifsc.edu.br/?app=g-jules</loc>
     <lastmod>2026-10-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>

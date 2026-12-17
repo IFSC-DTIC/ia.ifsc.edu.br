@@ -32,10 +32,10 @@ Este portal foi concebido e estruturado para operacionalizar as diretrizes da **
 
 ### 1. 4 Abas Temáticas Homologadas (Navegação em Fichário)
 - 🛠️ **Aplicações com IA:** Ferramentas desenvolvidas para automação de processos, auditoria, conformidade LGPD e apoio administrativo (Guardião LGPD, sez.iO, LaRDiC, Form2RIPD, Mapeamento de Dados, SIADS, RSC-TAE, etc.), além do **Questionário de Maturidade de IA no IFSC** (`/form`, exclusivo para contas `@ifsc.edu.br` e `@aluno.ifsc.edu.br`).
-- 🎓 **Google for Education (Workspace IFSC):** Recursos de IA integrados com suporte institucional e garantia contratual de não-treinamento sob login `@ifsc.edu.br` e `@aluno.ifsc.edu.br` (AI Studio, Gemini, NotebookLM, Colab com GPU T4, Jules, Antigravity, Opal, Pomelli, Stitch).
+- 🎓 **Google for Education (Workspace IFSC):** Recursos de IA integrados com suporte institucional e garantia contratual de não-treinamento sob login `@ifsc.edu.br` e `@aluno.ifsc.edu.br` (AI Studio, Gemini, Gemini Notebook, Colab com GPU T4, Antigravity, Pomelli, Stitch).
 - 💼 **Microsoft 365 Education (A1):** Copilot Web, Office Web, Teams, OneDrive (**100 GB por usuário**, conforme política global da Microsoft de 2024), Power BI e guia de autocadastro institucional.
 - 🤝 **Parcerias Oficiais para Estudantes e Servidores:** Hub de ferramentas de ponta com planos educacionais e gratuidades verificadas por e-mail institucional (`@aluno.ifsc.edu.br` ou `@ifsc.edu.br`):
-  - **Google AI para Universitários:** Plano Google AI Plus (400 GB) gratuito (R$ 0/mês) e Plano Google AI Pro (5 TB) com 75% de desconto por até 4 anos (R$ 23,99/mês), incluindo Gemini NotebookLM com até 1.500 páginas por caderno, Gemini Omni Flash, Nano Banana Pro, Google Antigravity, Jules e YouTube Premium Lite individual sem anúncios.
+  - **Google AI para Universitários:** Plano Google AI Plus (400 GB) gratuito (R$ 0/mês) e Plano Google AI Pro (5 TB) com 75% de desconto por até 4 anos (R$ 23,99/mês), incluindo Gemini Notebook com até 1.500 páginas por caderno, Gemini Omni Flash, Nano Banana Pro, Google Antigravity e YouTube Premium Lite individual sem anúncios.
   - **Canva para Educação (Canva Pro):** Acesso a Magic Write e Magic Media para discentes e docentes.
   - **GitHub Copilot (Education Pack):** Autocomplete e pair programming inteligente para estudantes e professores.
   - **Notion AI (Plano Plus):** Assistente de redação e organização acadêmica com IA.

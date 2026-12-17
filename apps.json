@@ -1,5 +1,54 @@
 [
   {
+    "name": "Pesquisa & Curadoria",
+    "slug": "pesquisa",
+    "iconKey": "pesquisa",
+    "apps": [
+      {
+        "id": "curador-cientifico",
+        "shortRoute": "/pesquisa",
+        "name": "Auxílio a Pesquisadores",
+        "url": "https://ai.studio/apps/acac04ff-0619-455d-87bb-e56f0f903975?fullscreenApplet=true",
+        "badge": "Pesquisa JBI",
+        "iconKey": "pesquisa",
+        "description": "Plataforma auditável para Revisão de Escopo (JBI / PRISMA-ScR) e Bibliometria (BIBLIO), com busca em lote por DOI (OpenAlex/Crossref), matriz de extração, exportação ABNT (.docx) e Diário de IA conforme Portaria CNPq nº 3.004/2026.",
+        "modalSummaryPoints": [
+          "Fase 0 (Viabilidade & PCC): definição do problema, matriz População/Conceito/Contexto e string booleana.",
+          "Trilha A (Revisão de Escopo JBI / PRISMA-ScR): 9 etapas com protocolo a priori, dupla leitura na triagem, Matriz JBI e rascunho PRISMA-ScR.",
+          "Trilha B (Bibliometria BIBLIO / Donthu et al.): 6 etapas com tesauro PT/EN, análise determinística de desempenho e coocorrência de termos.",
+          "Corpus, CAPES & Exportação: importação (.bib, .ris, .csv), enriquecimento DOI (OpenAlex/Crossref), fila CAFe/CAPES sem captura de senhas e exportação ABNT (.docx), Zotero e Diário de IA (Portaria CNPq nº 3.004/2026).",
+          "Base metodológica: Prof. Dr. João Antônio Palma Setti (Professor Visitante — UFSC)."
+        ],
+        "ot04_status": "Homologado IFSC",
+        "safety_rating": "CNPq 3.004/2026",
+        "tags": [
+          "pesquisa",
+          "auxilio a pesquisadores",
+          "curador cientifico",
+          "revisao de escopo",
+          "jbi",
+          "prisma-scr",
+          "bibliometria",
+          "zotero",
+          "abnt",
+          "cnpq",
+          "capes",
+          "docentes",
+          "alunos",
+          "servidores",
+          "ot04"
+        ],
+        "access_scope": "publico_gmail",
+        "domain_requirement": "Acesso web; acesso a textos pagos utiliza sua própria sessão CAFe/CAPES do IFSC sem captura de senhas",
+        "audiences": [
+          "servidores",
+          "alunos",
+          "comunidade"
+        ]
+      }
+    ]
+  },
+  {
     "name": "LGPD",
     "slug": "lgpd",
     "iconKey": "lgpd",

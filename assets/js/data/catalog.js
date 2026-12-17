@@ -8,6 +8,55 @@ const CDN_ICONS = 'https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png';
 // Coleção base de ferramentas institucionais IFSC (Fallback resiliente offline-first)
 export const defaultToolsCategories = [
   {
+    "name": "Pesquisa & Curadoria",
+    "slug": "pesquisa",
+    "iconKey": "pesquisa",
+    "apps": [
+      {
+        "id": "curador-cientifico",
+        "shortRoute": "/pesquisa",
+        "name": "Auxílio a Pesquisadores",
+        "url": "https://ai.studio/apps/acac04ff-0619-455d-87bb-e56f0f903975?fullscreenApplet=true",
+        "badge": "Pesquisa JBI",
+        "iconKey": "pesquisa",
+        "description": "Plataforma auditável para Revisão de Escopo (JBI / PRISMA-ScR) e Bibliometria (BIBLIO), com busca em lote por DOI (OpenAlex/Crossref), matriz de extração, exportação ABNT (.docx) e Diário de IA conforme Portaria CNPq nº 3.004/2026.",
+        "modalSummaryPoints": [
+          "Fase 0 (Viabilidade & PCC): definição do problema, matriz População/Conceito/Contexto e string booleana.",
+          "Trilha A (Revisão de Escopo JBI / PRISMA-ScR): 9 etapas com protocolo a priori, dupla leitura na triagem, Matriz JBI e rascunho PRISMA-ScR.",
+          "Trilha B (Bibliometria BIBLIO / Donthu et al.): 6 etapas com tesauro PT/EN, análise determinística de desempenho e coocorrência de termos.",
+          "Corpus, CAPES & Exportação: importação (.bib, .ris, .csv), enriquecimento DOI (OpenAlex/Crossref), fila CAFe/CAPES sem captura de senhas e exportação ABNT (.docx), Zotero e Diário de IA (Portaria CNPq nº 3.004/2026).",
+          "Base metodológica: Prof. Dr. João Antônio Palma Setti (Professor Visitante — UFSC)."
+        ],
+        "ot04_status": "Homologado IFSC",
+        "safety_rating": "CNPq 3.004/2026",
+        "tags": [
+          "pesquisa",
+          "auxilio a pesquisadores",
+          "curador cientifico",
+          "revisao de escopo",
+          "jbi",
+          "prisma-scr",
+          "bibliometria",
+          "zotero",
+          "abnt",
+          "cnpq",
+          "capes",
+          "docentes",
+          "alunos",
+          "servidores",
+          "ot04"
+        ],
+        "access_scope": "publico_gmail",
+        "domain_requirement": "Acesso web; acesso a textos pagos utiliza sua própria sessão CAFe/CAPES do IFSC sem captura de senhas",
+        "audiences": [
+          "servidores",
+          "alunos",
+          "comunidade"
+        ]
+      }
+    ]
+  },
+  {
     "name": "LGPD",
     "slug": "lgpd",
     "iconKey": "lgpd",
@@ -343,11 +392,12 @@ export const googleEduCategories = [
       },
       {
         id: "g-notebook",
-        name: "Google Notebook",
+        name: "Gemini Notebook",
         url: "https://notebook.google.com/",
         badge: "Caderno & RAG",
         iconUrl: "https://www.gstatic.com/images/branding/productlogos/notebooklm/v1/web-96dp/logo_notebooklm_color_1x_web_96dp.png",
-        description: "Caderno inteligente baseado em IA que sintetiza fontes, PDFs e documentos em notas e podcasts didáticos."
+        description: "Caderno inteligente baseado em IA (antigo NotebookLM) que sintetiza fontes, PDFs e documentos em notas e resumos didáticos em áudio e vídeo.",
+        tags: ["gemini notebook", "notebooklm", "notebook", "caderno", "rag", "pdf", "resumo"]
       },
       {
         id: "g-ai-studio",
@@ -450,11 +500,11 @@ export const googleEduCategories = [
     apps: [
       {
         id: "g-antigravity-2",
-        name: "Antigravity 2.0",
+        name: "Antigravity 2.0 (App Desktop)",
         url: "https://antigravity.google/download#antigravity-2",
         badge: "Hub & Orquestração",
         iconUrl: "https://antigravity.google/apple-touch-icon.png",
-        description: "Central de comando para gerenciar projetos, automações e orquestrar múltiplos agentes de IA locais em paralelo."
+        description: "Central de comando desktop (macOS, Windows e Linux) para gerenciar projetos, automações e orquestrar múltiplos agentes de IA locais em paralelo."
       },
       {
         id: "g-antigravity-ide",
@@ -462,7 +512,7 @@ export const googleEduCategories = [
         url: "https://antigravity.google/download#antigravity-ide",
         badge: "IDE Autônoma",
         iconUrl: "https://antigravity.google/assets/image/antigravity-logo.png",
-        description: "Ambiente de desenvolvimento integrado (IDE) autônomo com motor nativo de agentes, autocompletamento e artefatos."
+        description: "Editor de código autônomo AI-first com motor nativo de agentes, autocompletamento inline, revisão visual de diffs e artefatos."
       },
       {
         id: "g-antigravity-cli",
@@ -471,14 +521,6 @@ export const googleEduCategories = [
         badge: "Terminal & Agentes",
         iconUrl: "https://antigravity.google/apple-touch-icon.png",
         description: "Interface de linha de comando (TUI) leve e veloz para invocar, monitorar e interagir com agentes no terminal."
-      },
-      {
-        id: "g-jules",
-        name: "Jules (Google Labs)",
-        url: "https://jules.google.com/",
-        badge: "Agente de Código",
-        iconUrl: "https://www.gstatic.com/labs-code/code-app/favicon-48x48.png",
-        description: "Agente autônomo integrado ao GitHub que clona repositórios e programa backend, testes unitários e correções."
       },
       {
         id: "g-colab",
@@ -500,15 +542,7 @@ export const googleEduCategories = [
         url: "https://labs.google/",
         badge: "Hub Experimental",
         iconUrl: "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/google.png",
-        description: "Hub de experimentos de IA (ImageFX, VideoFX, MusicFX, Pomelli, Opal). Nota: Nem todas as ferramentas estão disponíveis na licença IFSC ou podem exigir lista de espera."
-      },
-      {
-        id: "g-opal",
-        name: "Google Opal (Google Labs)",
-        url: "https://opal.google",
-        badge: "No-Code & Mini-Apps",
-        iconUrl: "https://opal.google/images/favicon.png",
-        description: "Criação de miniaplicativos de IA descrevendo fluxos em linguagem natural com link compartilhável sem código."
+        description: "Hub de experimentos de IA (ImageFX, VideoFX, MusicFX, Pomelli). Nota: Nem todas as ferramentas estão disponíveis na licença IFSC ou podem exigir lista de espera."
       },
       {
         id: "g-pomelli",
@@ -684,7 +718,7 @@ export const defaultPartnershipsCategories = [
         "iconUrl": "https://www.gstatic.com/images/branding/productlogos/gemini/v1/web-96dp/logo_gemini_color_1x_web_96dp.png",
         "badge": "Gratuito @edu.br",
         "category": "IA & Produtividade",
-        "description": "Gemini 2.5 Pro: Modelo de IA mais avançado do Google com Deep Research. Geração de Vídeo: Acesso ao Veo 3 Fast, Flow e Whisk (1.000 créditos/mês). NotebookLM: 5x mais resumos em áudio e mais cadernos de estudo. Gemini Integrado no Gmail, Docs e Vids. Inclui 2 TB de armazenamento em nuvem.",
+        "description": "Gemini 2.5 Pro: Modelo de IA mais avançado do Google com Deep Research. Geração de Vídeo: Acesso ao Veo 3 Fast, Flow e Whisk (1.000 créditos/mês). Gemini Notebook: 5x mais resumos em áudio e mais cadernos de estudo. Gemini Integrado no Gmail, Docs e Vids. Inclui 2 TB de armazenamento em nuvem.",
         "opportunity_plan": "GRATUITO para estudantes verificados através de e-mail institucional @edu.br / @aluno.ifsc.edu.br",
         "ot04_status": "Parceria Oficial Estudantes",
         "safety_rating": "Google Education",
@@ -922,8 +956,8 @@ export function inferAudiences(app, cat = {}) {
   const publicTools = [
     'guardiao', 'chatbot', 'sezio', 'lardic', 'processo', 'bpmn-svg', 'manual',
     'g-gemini', 'g-notebook', 'g-ai-studio', 'g-stitch', 'g-flowmusic', 'g-vids',
-    'g-colab', 'g-antigravity-2', 'g-antigravity-ide', 'g-antigravity-cli', 'g-jules',
-    'g-labs-hub', 'g-opal', 'g-pomelli', 'g-workspace-studio', 'ms-bing', 'ms-edge'
+    'g-colab', 'g-antigravity-2', 'g-antigravity-ide', 'g-antigravity-cli',
+    'g-labs-hub', 'g-pomelli', 'g-workspace-studio', 'ms-bing', 'ms-edge'
   ];
   if (app.access_scope === 'publico_gmail' || tags.includes('publico') || slug === 'lgpd' || publicTools.includes(id)) {
     auds.add('comunidade');

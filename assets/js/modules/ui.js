@@ -3,7 +3,7 @@
  * Padrões de Acessibilidade (WCAG 2.1 AA) e Manual da Marca IFSC
  */
 
-import { Analytics } from './analytics.js?v=20261030v1';
+import { Analytics } from './analytics.js?v=20261216v1';
 
 export const tabsMeta = {
   tools: {
@@ -12,7 +12,7 @@ export const tabsMeta = {
   },
   google: {
     title: "Google AI & Education",
-    desc: "Gemini, NotebookLM, AI Studio, Colab e Antigravity homologados para o ecossistema IFSC."
+    desc: "Gemini, Gemini Notebook, AI Studio, Colab e Antigravity homologados para o ecossistema IFSC."
   },
   microsoft: {
     title: "Microsoft 365 Copilot",
